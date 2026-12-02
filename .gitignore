@@ -1,0 +1,13 @@
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+.DS_Store
+
+data/pytracebugs/bugfixes_train.csv
+data/pytracebugs/bugfixes_valid.csv
+data/__pycache__/
